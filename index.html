@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahmoud Elmalah | AI Engineer & Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Mahmoud Elmalah – AI Engineer specializing in Machine Learning, Computer Vision, NLP, and Full-Stack AI Systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">ME<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for opportunities
+        </div>
+        <h1 class="hero-name">Mahmoud<br /><span class="gradient-text">Elmalah</span></h1>
+        <p class="hero-title">AI Engineer &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; Full-Stack AI Systems</p>
+        <p class="hero-desc">Final-year AI & CS student with 15+ shipped projects spanning computer vision, NLP, multimodal AI, expert systems, and full-stack mobile development. Based in Alexandria, Egypt.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="mailto:mahmodcool5@gmail.com" class="btn btn-ghost">Get In Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">15+</span>
+            <span class="stat-label">Projects Shipped</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">4th</span>
+            <span class="stat-label">ECPC Rank</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">2026</span>
+            <span class="stat-label">Graduating</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame main-photo-frame">
+          <img src="main_photo.jpg" alt="Mahmoud Elmalah" class="profile-photo" id="main-photo" />
+          <div class="photo-glow"></div>
+        </div>
+        <div class="photo-badge-card ecpc-card">
+          <img src="ecpc_photo.jpg" alt="Mahmoud at ECPC/ACPC" class="ecpc-thumb" id="ecpc-photo" />
+          <div class="ecpc-info">
+            <span class="ecpc-label">ECPC Competition</span>
+            <span class="ecpc-rank">🏆 Ranked 4th</span>
+          </div>
+        </div>
+        <div class="floating-tag tag-1">
+          <span>🤖 AI/ML</span>
+        </div>
+        <div class="floating-tag tag-2">
+          <span>👁️ Computer Vision</span>
+        </div>
+        <div class="floating-tag tag-3">
+          <span>🧠 NLP</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2>Bridging AI Research<br />& Real-World Impact</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a final-year <strong>Computer Science student with AI specialisation</strong> at Pharos University in Alexandria, graduating June 2026. I've built and shipped 15+ projects that span the full AI development lifecycle — from raw data collection through model training to deployed production systems.</p>
+          <p>My work covers <strong>computer vision</strong> (YOLOv8, ResNet50, OpenCV), <strong>NLP & Transformers</strong> (HuggingFace, LangChain), <strong>multimodal AI systems</strong>, and <strong>full-stack deployment</strong> (FastAPI backends + Flutter frontends). I'm especially passionate about building AI that solves real health and social problems.</p>
+          <p>My graduation project is a <strong>medical AI triage system</strong> combining facial expression, voice, and text analysis to pre-screen for mental health conditions. I believe in open source — most of my work is MIT-licensed on GitHub.</p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-icon">🎓</span>
+              <div>
+                <span class="info-label">University</span>
+                <span class="info-val">Pharos University, Alexandria</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-val">Alexandria, Egypt</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📧</span>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-val">mahmodcool5@gmail.com</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📱</span>
+              <div>
+                <span class="info-label">Phone</span>
+                <span class="info-val">+20 100 794 0260</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-image-col">
+          <div class="about-img-wrapper">
+            <img src="ecpc_photo.jpg" alt="Mahmoud at ECPC Competition" class="about-img" />
+            <div class="about-img-badge">
+              <span>🏆</span>
+              <div>
+                <strong>ECPC 2024</strong>
+                <small>4th Place</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Technical Skills</span>
+        <h2>My Tech Stack</h2>
+        <p class="section-desc">A comprehensive toolkit built through hands-on project experience</p>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">🤖</div>
+          <h3>AI / ML / DL</h3>
+          <div class="skill-tags">
+            <span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span>
+            <span>HuggingFace</span><span>YOLOv8</span><span>ResNet50</span>
+            <span>CatBoost</span><span>XGBoost</span><span>CNNs</span>
+            <span>Random Forest</span><span>Naive Bayes</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">👁️</div>
+          <h3>Computer Vision & Audio</h3>
+          <div class="skill-tags">
+            <span>OpenCV</span><span>MediaPipe</span><span>MFCC</span>
+            <span>Mel-spectrograms</span><span>STFT</span><span>YOLOv8</span>
+            <span>Face Recognition</span><span>Biometrics</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">✨</div>
+          <h3>Generative AI & NLP</h3>
+          <div class="skill-tags">
+            <span>LangChain</span><span>Gemini 2.0 Flash API</span>
+            <span>OpenAI API</span><span>Prompt Engineering</span>
+            <span>RAG Pipelines</span><span>Transformers</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <h3>Backend & APIs</h3>
+          <div class="skill-tags">
+            <span>FastAPI</span><span>Node.js</span><span>REST APIs</span>
+            <span>Firebase</span><span>Supabase</span><span>Microservices</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">📱</div>
+          <h3>Frontend & Mobile</h3>
+          <div class="skill-tags">
+            <span>Flutter</span><span>Dart</span><span>React</span>
+            <span>HTML5/CSS3</span><span>JavaScript ES6+</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>Java</span><span>JavaScript</span>
+            <span>C++</span><span>Dart</span><span>SQL</span>
+            <span>NoSQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">📊</div>
+          <h3>Data Science</h3>
+          <div class="skill-tags">
+            <span>Pandas</span><span>NumPy</span><span>Matplotlib</span>
+            <span>Seaborn</span><span>Power BI</span><span>Jupyter</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🛠️</div>
+          <h3>DevOps & Tools</h3>
+          <div class="skill-tags">
+            <span>Git</span><span>GitHub</span><span>Docker</span>
+            <span>Linux (Ubuntu)</span><span>VS Code</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Projects</span>
+        <h2>Things I've Built</h2>
+        <p class="section-desc">15+ shipped projects — from research to deployed production systems</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-header">
+            <div class="project-tag">🎓 Graduation Project</div>
+            <div class="project-date">Jan 2026 – Present</div>
+          </div>
+          <h3>Medical Eye Muscle Detection System</h3>
+          <p>AI diagnostic system to automatically classify impaired eye muscles, replicating a process traditionally performed manually by ophthalmologists. Includes full 5-chapter IEEE-formatted thesis.</p>
+          <div class="project-tech">
+            <span>Python</span><span>OpenCV</span><span>Deep Learning</span><span>FastAPI</span><span>Flutter</span>
+          </div>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-header">
+            <div class="project-tag">🧠 Multimodal AI</div>
+            <div class="project-date">Aug 2024 – Present</div>
+          </div>
+          <h3>AI Mental Health Companion</h3>
+          <p>Multimodal pre-screening system for ADHD, depression, autism, and social anxiety using parallel text, voice, and facial-expression models with weighted probability aggregation.</p>
+          <div class="project-tech">
+            <span>FastAPI</span><span>Flutter</span><span>ResNet50</span><span>MFCC/CNN</span><span>MediaPipe</span><span>CatBoost</span><span>Gemini API</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-tag">👁️ Computer Vision</div>
+            <div class="project-date">Jan 2025 – Present</div>
+          </div>
+          <h3>AI Attendance System</h3>
+          <p>Real-time automated attendance using YOLOv8 face detection and recognition in classroom environments with custom data augmentation for edge deployment.</p>
+          <div class="project-tech">
+            <span>Python</span><span>YOLOv8</span><span>OpenCV</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-tag">🔐 Biometrics</div>
+            <div class="project-date">Feb 2026</div>
+          </div>
+          <h3>IDentix – Biometric Authentication</h3>
+          <p>Dual-trait biometric authentication pipeline combining two independent biometric signals for secure, spoof-resistant identity verification. MIT licensed.</p>
+          <div class="project-tech">
+            <span>Python</span><span>Computer Vision</span><span>Biometric Fusion</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-tag">🏰 Expert System</div>
+            <div class="project-date">Apr 2026</div>
+          </div>
+          <h3>Kingdom Advisor</h3>
+          <p>Rule-based expert system in pure JavaScript demonstrating forward chaining, production rules, and inference engine design through a medieval kingdom management simulator.</p>
+          <div class="project-tech">
+            <span>Vanilla JavaScript</span><span>HTML</span><span>Forward Chaining</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-tag">🏭 IoT / Industrial</div>
+            <div class="project-date">Dec 2024 – Feb 2025</div>
+          </div>
+          <h3>HydroSentinel</h3>
+          <p>Industrial IoT dashboard for cooling tower and reverse-osmosis chemistry monitoring, computing six water quality indices (LSI, RSI, PSI) with real-time alerts. MIT licensed.</p>
+          <div class="project-tech">
+            <span>Flutter</span><span>Dart</span><span>Supabase</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-tag">🏥 Medical AI</div>
+            <div class="project-date">2025</div>
+          </div>
+          <h3>Pneumonia Detector</h3>
+          <p>CNN trained on chest X-ray data to detect pneumonia with high validation accuracy. Open-source, MIT licensed.</p>
+          <div class="project-tech">
+            <span>Python</span><span>TensorFlow</span><span>CNN</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-tag">🗓️ AI Assistant</div>
+            <div class="project-date">Sep 2023 – Jan 2024</div>
+          </div>
+          <h3>Kairos AI – Calendar Assistant</h3>
+          <p>AI scheduling assistant with natural-language chatbot interface, automated conflict detection, and Google Calendar integration via Flutter.</p>
+          <div class="project-tech">
+            <span>Flutter</span><span>Dart</span><span>Gemini API</span><span>Firebase</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-tag">🎵 Audio ML</div>
+            <div class="project-date">Feb 2023 – Jun 2023</div>
+          </div>
+          <h3>Music Genre Classification</h3>
+          <p>Multi-class audio classifier using MFCC and spectral features with Naive Bayes, Decision Trees, and XGBoost achieving competitive genre prediction accuracy.</p>
+          <div class="project-tech">
+            <span>Python</span><span>Scikit-learn</span><span>Naive Bayes</span><span>XGBoost</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-tag">📄 Tools</div>
+            <div class="project-date">2025</div>
+          </div>
+          <h3>PDF OCR Tool</h3>
+          <p>CLI tool for extracting and indexing text from scanned PDFs using OCR, enabling full-text search over document corpora. Public repo, MIT licensed.</p>
+          <div class="project-tech">
+            <span>Python</span><span>OCR</span><span>PDF Processing</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Experience</span>
+        <h2>Leadership & Work</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3>Project Lead / AI Developer</h3>
+              <span class="timeline-period">Sep 2022 – Present</span>
+            </div>
+            <div class="timeline-org">Pharos University in Alexandria &nbsp;·&nbsp; Academic & Independent Projects</div>
+            <ul class="timeline-list">
+              <li>Led full project lifecycle for 15+ AI and software projects: requirements gathering, system architecture, sprint planning, and final delivery.</li>
+              <li>Designed, trained, and evaluated ML models across computer vision, NLP, and audio domains; performed hyperparameter tuning and ablation studies.</li>
+              <li>Mentored peers in deep learning concepts, model evaluation, and professional software design methodologies.</li>
+              <li>Maintained a public GitHub portfolio with IEEE-style documentation, Mermaid architecture diagrams, and MIT-licensed open-source releases.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="section-header" style="margin-top: 4rem;">
+        <span class="section-tag">Education</span>
+        <h2>Academic Background</h2>
+      </div>
+      <div class="education-card">
+        <div class="edu-icon">🎓</div>
+        <div class="edu-content">
+          <h3>B.Sc. Computer Science – AI Specialisation</h3>
+          <p class="edu-org">Pharos University in Alexandria (PUA) · Alexandria, Egypt</p>
+          <p class="edu-date">Graduating June 2026</p>
+          <div class="edu-courses">
+            <strong>Relevant Coursework:</strong>
+            <div class="course-tags">
+              <span>AI & Machine Learning</span>
+              <span>Audio Signal Processing (STFT, MFCCs)</span>
+              <span>Computer Vision</span>
+              <span>Data Analysis</span>
+              <span>Knowledge Representation & Reasoning</span>
+              <span>Software Design Methodologies</span>
+              <span>Logic Circuit Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Achievements</span>
+        <h2>Certifications & Awards</h2>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card highlight">
+          <div class="cert-icon">🏆</div>
+          <h3>ECPC</h3>
+          <p>Egyptian Collegiate Programming Contest</p>
+          <span class="cert-badge">Ranked 4th</span>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">📊</div>
+          <h3>Power BI Data Visualisation</h3>
+          <p>Data visualisation and business intelligence</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">📱</div>
+          <h3>Flutter Mobile Development</h3>
+          <p>Cross-platform mobile app development</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">⚙️</div>
+          <h3>Backend Development</h3>
+          <p>Server-side development and APIs</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🔌</div>
+          <h3>Logic Circuit Design</h3>
+          <p>Digital logic and circuit fundamentals</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🧬</div>
+          <h3>NLPs</h3>
+          <p>Natural Language Processing techniques</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🤖</div>
+          <h3>Deep Learning</h3>
+          <p>Neural networks and deep learning methods</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">📈</div>
+          <h3>Inove Egypt – Marketing</h3>
+          <p>Digital marketing and growth strategies</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Languages -->
+  <section id="languages" class="languages-section">
+    <div class="container">
+      <div class="lang-grid">
+        <div class="lang-item">
+          <span class="lang-flag">🇪🇬</span>
+          <div>
+            <strong>Arabic</strong>
+            <span>Native</span>
+          </div>
+        </div>
+        <div class="lang-divider"></div>
+        <div class="lang-item">
+          <span class="lang-flag">🇬🇧</span>
+          <div>
+            <strong>English</strong>
+            <span>Professional Working Proficiency (B2)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Let's Work Together</h2>
+        <p class="section-desc">Open to AI engineering roles, collaborations, and freelance projects</p>
+      </div>
+      <div class="contact-grid">
+        <a href="mailto:mahmodcool5@gmail.com" class="contact-card" id="contact-email">
+          <div class="contact-icon">📧</div>
+          <h3>Email</h3>
+          <p>mahmodcool5@gmail.com</p>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-card" id="contact-linkedin">
+          <div class="contact-icon">💼</div>
+          <h3>LinkedIn</h3>
+          <p>Connect professionally</p>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="contact-card" id="contact-github">
+          <div class="contact-icon">🐙</div>
+          <h3>GitHub</h3>
+          <p>View my open-source work</p>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="tel:+201007940260" class="contact-card" id="contact-phone">
+          <div class="contact-icon">📱</div>
+          <h3>Phone</h3>
+          <p>+20 100 794 0260</p>
+          <span class="contact-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <span class="footer-logo">ME<span class="dot">.</span></span>
+        <p>© 2026 Mahmoud Elmalah · Built with passion for AI & innovation</p>
+        <div class="footer-links">
+          <a href="mailto:mahmodcool5@gmail.com">Email</a>
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
